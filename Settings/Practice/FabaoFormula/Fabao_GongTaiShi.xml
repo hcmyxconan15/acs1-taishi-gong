@@ -1,0 +1,124 @@
+<FabaoFormulas>
+	<List>
+		<Fabao Name="MiBaoFormula_XuanJun">
+			<Normal>0</Normal>
+			<ItemName>Item_MiBaoFormula_XuanJun</ItemName>
+			<Level>20</Level>
+			<SuccessRate>-1</SuccessRate>
+			<Count>1</Count>
+			<Beauty>23</Beauty>
+			<Rate>15</Rate>
+		</Fabao>
+
+		<Fabao Name="MiBaoFormula_WangGu">
+			<Normal>0</Normal>
+			<ItemName>Item_MiBaoFormula_WangGu</ItemName>
+			<Level>20</Level>
+			<SuccessRate>-1</SuccessRate>
+			<Count>1</Count>
+			<Beauty>23</Beauty>
+			<Rate>15</Rate>
+		</Fabao>
+		
+		<Fabao Name="MiBaoFormula_QianFu">
+			<Normal>0</Normal>
+			<ItemName>Item_MiBaoFormula_QianFu</ItemName>
+			<Level>20</Level>
+			<SuccessRate>-1</SuccessRate>
+			<Count>1</Count>
+			<Beauty>23</Beauty>
+			<Rate>15</Rate>
+		</Fabao>
+
+		<Fabao Name="MiBaoFormula_PiaoMiao">
+			<Normal>0</Normal>
+			<ItemName>Item_MiBaoFormula_PiaoMiao</ItemName>
+			<Level>20</Level>
+			<SuccessRate>-1</SuccessRate>
+			<Count>1</Count>
+			<Beauty>23</Beauty>
+			<Rate>15</Rate>
+		</Fabao>
+
+		<Fabao Name="MiBaoFormula_TianSheng">
+			<Normal>0</Normal>
+			<ItemName>Item_MiBaoFormula_TianSheng</ItemName>
+			<Level>20</Level>
+			<SuccessRate>-1</SuccessRate>
+			<Count>1</Count>
+			<Beauty>23</Beauty>
+			<Rate>15</Rate>
+		</Fabao>
+
+		<Fabao Name="MiBaoFormula_MingTing">
+			<Normal>0</Normal>
+			<ItemName>Item_MiBaoFormula_MingTing</ItemName>
+			<Level>20</Level>
+			<SuccessRate>-1</SuccessRate>
+			<Count>1</Count>
+			<Beauty>23</Beauty>
+			<Rate>15</Rate>
+		</Fabao>
+
+		<Fabao Name="MiBaoFormula_ZiMing">
+			<Normal>0</Normal>
+			<ItemName>Item_MiBaoFormula_ZiMing</ItemName>
+			<Level>20</Level>
+			<SuccessRate>-1</SuccessRate>
+			<Count>1</Count>
+			<Beauty>23</Beauty>
+			<Rate>15</Rate>
+		</Fabao>
+		
+		<Fabao Name="MiBaoFormula_QueYue">
+			<Normal>0</Normal>
+			<ItemName>Item_MiBaoFormula_QueYue</ItemName>
+			<Level>20</Level>
+			<SuccessRate>-1</SuccessRate>
+			<Count>1</Count>
+			<Beauty>23</Beauty>
+			<Rate>15</Rate>
+		</Fabao>
+		
+		<Fabao Name="MiBaoFormula_ShuTong">
+			<Normal>0</Normal>
+			<ItemName>Item_MiBaoFormula_ShuTong</ItemName>
+			<Level>20</Level>
+			<SuccessRate>-1</SuccessRate>
+			<Count>1</Count>
+			<Beauty>23</Beauty>
+			<Rate>15</Rate>
+		</Fabao>
+		
+		<Fabao Name="MiBaoFormula_Panchi">
+			<Normal>0</Normal>
+			<ItemName>Item_MiBaoFormula_Panchi</ItemName>
+			<Level>20</Level>
+			<SuccessRate>-1</SuccessRate>
+			<Count>1</Count>
+			<Beauty>23</Beauty>
+			<Rate>15</Rate>
+		</Fabao>
+		
+		<Fabao Name="MiBaoFormula_Lingxi">
+			<Normal>0</Normal>
+			<ItemName>Item_MiBaoFormula_Lingxi</ItemName>
+			<Level>20</Level>
+			<SuccessRate>-1</SuccessRate>
+			<Count>1</Count>
+			<Beauty>23</Beauty>
+			<Rate>15</Rate>
+		</Fabao>
+		
+		<Fabao Name="MiBaoFormula_BiYuQingLian">
+			<Normal>0</Normal>
+			<ItemName>Item_MiBaoFormula_BiYuQingLian</ItemName>
+			<Level>20</Level>
+			<SuccessRate>-1</SuccessRate>
+			<Count>1</Count>
+			<Beauty>23</Beauty>
+			<Rate>15</Rate>
+		</Fabao>
+
+	</List>
+</FabaoFormulas>

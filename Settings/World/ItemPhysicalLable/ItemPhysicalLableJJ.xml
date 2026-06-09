@@ -1,0 +1,23 @@
+<PhysicalLables><List>
+
+	<Lable Name="xiao"> <!--精密物件-->
+		<Effects>
+			<li Kind="Scale" Addp="-0.8"/>
+		</Effects>
+	</Lable>
+
+	<Lable Name="xuanjunjian"> <!--玄钧剑-->
+		<Effects>
+			<li Kind="AttackPower" Addp="50"/><!--法宝威力-->
+			<li Kind="LingRecover" Addp="30"/><!--回灵速度-->
+			<li Kind="MaxLing" Addp="55"/><!--灵气容量-->
+			<li Kind="FlySpeed" Addp="9"/><!--飞行速度-->
+			<li Kind="RotSpeed" Addp="9"/><!--转弯速度-->
+			<li Kind="KnockBackResistance" Addp="9"/><!--击退抵抗-->
+			<li Kind="KnockBackAddition" Addp="9"/><!--击退强度-->
+			<li Kind="TailLenght" Addp="5"/><!--拖尾长度-->
+			<li Kind="Scale" Addp="5"/><!--体积-->
+			<li Kind="AttackRate" Addp="0.3"/><!--攻击间隔-->
+		</Effects>
+	
+</List></PhysicalLables> 
